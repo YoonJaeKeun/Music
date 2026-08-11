@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">기본음과 고조파의 파형 및 스펙트럼</title>
+  <desc id="desc">기본 주파수 110헤르츠와 2차, 3차, 4차 고조파의 파형, 이들을 합성한 파형, 주파수 스펙트럼을 비교한 교육용 그림</desc>
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Noto Sans KR", sans-serif; fill: #172033; }
+    .title { font-size: 30px; font-weight: 700; }
+    .label { font-size: 20px; font-weight: 650; }
+    .note { font-size: 16px; fill: #526078; }
+    .axis { stroke: #aeb9c9; stroke-width: 1.5; }
+    .wave { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <text x="52" y="55" class="title">기본음과 고조파: 파형을 더하면 음색이 만들어진다</text>
+  <text x="52" y="84" class="note">예시 기본 주파수 f₀ = 110 Hz · 가로축은 시간, 세로축은 상대 진폭</text>
+
+  <g transform="translate(52 125)">
+    <text y="22" class="label">기본음 110 Hz</text><text x="190" y="22" class="note">진폭 1</text>
+    <line x1="0" y1="75" x2="690" y2="75" class="axis"/>
+    <path class="wave" stroke="#2563eb" d="M0 75 C29 10 58 10 87 75 S145 140 174 75 S232 10 261 75 S319 140 348 75 S406 10 435 75 S493 140 522 75 S580 10 609 75 S667 140 696 75"/>
+  </g>
+  <g transform="translate(52 260)">
+    <text y="22" class="label">2차 고조파 220 Hz</text><text x="220" y="22" class="note">진폭 0.50</text>
+    <line x1="0" y1="75" x2="690" y2="75" class="axis"/>
+    <path class="wave" stroke="#0d9488" d="M0 75 C15 40 29 40 44 75 S73 110 87 75 S116 40 131 75 S160 110 174 75 S203 40 218 75 S247 110 261 75 S290 40 305 75 S334 110 348 75 S377 40 392 75 S421 110 435 75 S464 40 479 75 S508 110 522 75 S551 40 566 75 S595 110 609 75 S638 40 653 75 S682 110 696 75"/>
+  </g>
+  <g transform="translate(52 395)">
+    <text y="22" class="label">3·4차 고조파</text><text x="175" y="22" class="note">330 Hz + 440 Hz, 더 작은 진폭</text>
+    <line x1="0" y1="75" x2="690" y2="75" class="axis"/>
+    <path class="wave" stroke="#f59e0b" d="M0 75 C10 53 19 53 29 75 S48 97 58 75 S77 53 87 75 S106 97 116 75 S135 53 145 75 S164 97 174 75 S193 53 203 75 S222 97 232 75 S251 53 261 75 S280 97 290 75 S309 53 319 75 S338 97 348 75 S367 53 377 75 S396 97 406 75 S425 53 435 75 S454 97 464 75 S483 53 493 75 S512 97 522 75 S541 53 551 75 S570 97 580 75 S599 53 609 75 S628 97 638 75 S657 53 667 75 S686 97 696 75"/>
+  </g>
+  <g transform="translate(52 530)">
+    <text y="22" class="label">합성 파형</text><text x="125" y="22" class="note">같은 주기로 반복되지만 모양은 복잡해진다</text>
+    <line x1="0" y1="75" x2="690" y2="75" class="axis"/>
+    <path class="wave" stroke="#7c3aed" d="M0 75 C18 18 38 20 55 48 C72 77 77 102 94 105 C115 109 128 43 153 42 C172 41 172 89 194 100 C215 110 230 60 251 48 C272 37 286 80 305 94 C325 109 342 76 360 56 C382 31 398 61 416 88 C434 115 456 96 472 67 C490 34 507 47 526 83 C545 119 567 95 584 60 C601 27 620 51 639 91 C656 126 679 102 696 75"/>
+  </g>
+
+  <g transform="translate(800 145)">
+    <text y="0" class="label">주파수 스펙트럼</text>
+    <line x1="0" y1="430" x2="330" y2="430" class="axis"/>
+    <line x1="0" y1="40" x2="0" y2="430" class="axis"/>
+    <rect x="25" y="80" width="45" height="350" rx="5" fill="#2563eb"/>
+    <rect x="105" y="250" width="45" height="180" rx="5" fill="#0d9488"/>
+    <rect x="185" y="325" width="45" height="105" rx="5" fill="#f59e0b"/>
+    <rect x="265" y="365" width="45" height="65" rx="5" fill="#ef4444"/>
+    <text x="47" y="458" text-anchor="middle" class="note">110</text>
+    <text x="127" y="458" text-anchor="middle" class="note">220</text>
+    <text x="207" y="458" text-anchor="middle" class="note">330</text>
+    <text x="287" y="458" text-anchor="middle" class="note">440</text>
+    <text x="165" y="492" text-anchor="middle" class="note">주파수 (Hz)</text>
+    <text x="-195" y="-18" transform="rotate(-90)" text-anchor="middle" class="note">상대 진폭</text>
+    <text x="165" y="535" text-anchor="middle" class="note">막대의 위치 = 주파수</text>
+    <text x="165" y="560" text-anchor="middle" class="note">막대의 높이 = 각 성분의 세기</text>
+  </g>
+  <text x="52" y="726" class="note">※ 실제 악기음은 시간에 따라 각 성분의 세기가 변하며, 비정수배 성분과 잡음도 포함할 수 있다.</text>
+</svg>
